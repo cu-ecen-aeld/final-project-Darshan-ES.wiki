@@ -9,9 +9,10 @@ This page provides an overview of **Darshan Salian**'s contribution to the AESD 
 🎥 See **[Project Demonstration Video](<TODO: insert link to video>)**
 
 The video demonstrates:
-- Setup of widget X
-- Connecting to widget X using widget Y
-- Demonstrating feature Z of widget X
+- Setup of 2 RPI
+- Inital BUildroot Setup
+- Demonstrating feature socket programming between 2 RPI 
+- TEXT Detection
 
 ---
 
