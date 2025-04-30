@@ -1,7 +1,7 @@
 # Kernel-Based Real-Time Text Detection
 
 ## Overview
-This project detects text from live camera input on Raspberry Pi. A Linux kernel driver handles raw image data converting it into 2D array (bytes). In user space, an OCR engine processes frames and extracts text. The result is written to a kernel custom device file. The system sends detected text to another Raspberry Pi over the network. Buildroot is used to build the operating system and integrate the kernel module and OCR application. The setup supports communication between kernel and user space, allowing data to move from camera to remote device without requiring complex middleware or graphical environments.
+This project implements a real-time OCR-based visual keyword detection system using a dual-Raspberry Pi setup. The system is designed to capture and analyze visual data from a live camera feed to detect and validate the appearance of specific target words. It leverages the capabilities of  Optical Character Recognition (OCR) to interpret text displayed in the environment, such as handwritten or printed labels. The sender Raspberry Pi is responsible for acquiring video frames and transmitting them over a network connection, while the receiver Raspberry Pi decodes the images, processes them with EasyOCR, and continuously monitors the extracted text for occurrences of words.
 
 ## Block Diagram
 ![Text Detection Block Diagram](https://github.com/user-attachments/assets/aa7be466-7bd3-4a42-ae04-7ca9b9b7df98)
