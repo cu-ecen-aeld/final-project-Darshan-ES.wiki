@@ -19,9 +19,8 @@ The video demonstrates:
 
 The most difficult challenges I faced during the implementation of this project were:
 
-- Challenge 1: < I was not able>
-- Challenge 2: <Verifying real-time OCR output and ensuring test completeness>
-
+- Challenge 1: < I was not able to get node video through kernel space implementation>
+- Challenge 2: <wifi config clashing with pre-existing network in init.d >
 
 ---
 
@@ -29,8 +28,9 @@ The most difficult challenges I faced during the implementation of this project 
 
 The most important lessons I learned from this project include:
 
-- Lesson 1: <How to implement reliable socket communication in Python using sendall() and custom binary packet headers>
-- Lesson 2: <How to handle real-time streaming and frame integrity over raw TCP sockets with manual header framing>
+- Lesson 1: < Image Data processing/handling can be done in any format as long as you have time and processing power >
+- Lesson 2: < Adding packages in buildroot without proper planning can result in clashing >
+- Lesson 3: < You need GPU to handle AI processing efficiently and faster. This is a significant factor >
 
 
 ---
