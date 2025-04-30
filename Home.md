@@ -4,7 +4,8 @@
 This project detects text from live camera input on Raspberry Pi. A Linux kernel driver handles raw image data converting it into 2D array (bytes). In user space, an OCR engine processes frames and extracts text. The result is written to a kernel custom device file. The system sends detected text to another Raspberry Pi over the network. Buildroot is used to build the operating system and integrate the kernel module and OCR application. The setup supports communication between kernel and user space, allowing data to move from camera to remote device without requiring complex middleware or graphical environments.
 
 ## Block Diagram
-![Text Detection Block Diagram](https://github.com/user-attachments/assets/11ca4876-e189-4cf1-8d3c-8aed58630372)
+![Text Detection Block Diagram](https://github.com/user-attachments/assets/aa7be466-7bd3-4a42-ae04-7ca9b9b7df98)
+
 
 ## Target Build System
 We plan to use Buildroot v2024.02.x to deploy to Raspberry Pi 4
