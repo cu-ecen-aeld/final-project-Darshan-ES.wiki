@@ -6,7 +6,7 @@ This page provides an overview of **Darshan Salian**'s contribution to the AESD 
 
 # Video Outline
 
-🎥 See **[Project Demonstration Video]([TODO: insert link to video](https://drive.google.com/file/d/1Lasz6FcwtqnsSoK-lusF4E8mrgBLMuT3/view?usp=drive_link))**
+🎥 See **[Project Demonstration Video](https://drive.google.com/file/d/1Lasz6FcwtqnsSoK-lusF4E8mrgBLMuT3/view?usp=drive_link)**
 
 The video demonstrates:
 - Setup of 2 RPI
