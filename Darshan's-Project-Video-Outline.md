@@ -1,6 +1,6 @@
 # Overview
 
-This page provides an overview of **<Darshan Salian>**'s contribution to the AESD Final Project.
+This page provides an overview of **Darshan Salian**'s contribution to the AESD Final Project.
 
 ---
 
@@ -19,9 +19,9 @@ The video demonstrates:
 
 The most difficult challenges I faced during the implementation of this project were:
 
-- Challenge 1: <Brief description>
-- Challenge 2: <Brief description>
-- Challenge 3: <Optional>
+- Challenge 1: <Establishing and maintaining a robust TCP/IP connection between two Raspberry Pis for real-time JPEG frame streaming>
+- Challenge 2: <Verifying real-time OCR output and ensuring test completeness>
+
 
 ---
 
@@ -29,9 +29,9 @@ The most difficult challenges I faced during the implementation of this project 
 
 The most important lessons I learned from this project include:
 
-- Lesson 1: <e.g., Interfacing devices using SPI>
-- Lesson 2: <e.g., Debugging network socket communication>
-- Lesson 3: <Optional>
+- Lesson 1: <How to implement reliable socket communication in Python using sendall() and custom binary packet headers>
+- Lesson 2: <How to handle real-time streaming and frame integrity over raw TCP sockets with manual header framing>
+
 
 ---
 
