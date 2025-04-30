@@ -28,8 +28,8 @@ text detection using OCR techniques in user space with OpenCV and EasyOCR
 N/A
 
 ## Source Code Organization
-Buildroot Repository: [Darshan final project](https://github.com/cu-ecen-aeld/final-project-Darshan-ES)   
-Application Repository: [Sriram final Project](https://github.com/cu-ecen-aeld/final-project-Sriramz2002)
+Buildroot Repository: [Sriram final Project](https://github.com/cu-ecen-aeld/final-project-Sriramz2002)
+Application Repository: [Darshan final project](https://github.com/cu-ecen-aeld/final-project-Darshan-ES)  
 
 ## Team project member
 Darshan Salian: Responsible for Buildroot and Socket programming  
