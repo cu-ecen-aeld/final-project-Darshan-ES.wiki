@@ -19,8 +19,8 @@ The video demonstrates:
 
 The most difficult challenges I faced during the implementation of this project were:
 
-- Challenge 1: < I was not able to get node video through kernel space implementation>
-- Challenge 2: <wifi config clashing with pre-existing network in init.d >
+- Challenge 1: < I was not able to get node video through kernel space implementation >
+- Challenge 2: < wifi config clashing with pre-existing network in init.d >
 
 ---
 
