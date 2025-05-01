@@ -1,6 +1,7 @@
 # Overview
 
 This page provides an overview of **Darshan Salian**'s contribution to the AESD Final Project.
+- I was responsible for Initial buildroot Setup for RPI and Setting up the socket programming infrastructure for real time communication between two Raspberry Pis. I configured a minimal embedded Linux system that could support Python, pip, and dependencies like OpenCV and EasyOCR for on-device OCR processing. I also developed the TCP socket communication pipeline that reliably streamed JPEG frames from the sender Pi to the receiver. Through this role, I ensured the system functioned efficiently
 
 ---
 
@@ -10,9 +11,9 @@ This page provides an overview of **Darshan Salian**'s contribution to the AESD 
 
 The video demonstrates:
 - Setup of 2 RPI
-- Inital BUildroot Setup
-- Demonstrating feature socket programming between 2 RPI 
-- TEXT Detection
+- Demonstrating feature socket programming between 2 RPI
+- Inital Buildroot Setup 
+- TEXT Detection on OCR Stream
 
 ---
 
