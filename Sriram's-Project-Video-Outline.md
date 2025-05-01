@@ -1,6 +1,6 @@
 # Overview
 
-This page provides an overview of **Sriram Jayaraman**'s contribution to the AESD Final Project.
+This page overviews **Sriram Jayaraman**'s contribution to the AESD Final Project.
 
 ---
 
@@ -8,10 +8,12 @@ This page provides an overview of **Sriram Jayaraman**'s contribution to the AES
 
 See **[Project Demonstration Video](https://drive.google.com/file/d/1q13fLMH5SZX7wvjI7v4FM1-kM9L8dhD2/view?usp=drive_link)**
 
-The video demonstrates:
-- Setup of widget X
-- Connecting to widget X using widget Y
-- Demonstrating feature Z of widget X
+The video outline:
+- Project setup
+- web camera pipeline
+- Python sender script in buildroot RPI_1 
+- receiver script in RPI_2
+- AI explanation
 
 ---
 
