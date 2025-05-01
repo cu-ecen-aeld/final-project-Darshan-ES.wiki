@@ -6,7 +6,7 @@ This page provides an overview of **Sriram Jayaraman**'s contribution to the AES
 
 # Video Outline
 
-🎥 See **[Project Demonstration Video](https://drive.google.com/drive/folders/1LdVqWShmj25uoLu_aiBLAzwBgz8D10xO?usp=drive_link)**
+See **[Project Demonstration Video](https://drive.google.com/file/d/1q13fLMH5SZX7wvjI7v4FM1-kM9L8dhD2/view?usp=drive_link)**
 
 The video demonstrates:
 - Setup of widget X
