@@ -1,4 +1,4 @@
-# Kernel-Based Real-Time Text Detection
+# Distributed Visual Keyword Detection System Using Buildroot Linux & OCR
 
 ## Overview
 This project implements a real-time OCR-based visual keyword detection system using a dual-Raspberry Pi setup. The system is designed to capture and analyze visual data from a live camera feed to detect and validate the appearance of specific target words. It leverages the capabilities of  Optical Character Recognition (OCR) to interpret text displayed in the environment, such as handwritten or printed labels. The sender Raspberry Pi is responsible for acquiring video frames and transmitting them over a network connection, while the receiver Raspberry Pi decodes the images, processes them with EasyOCR, and continuously monitors the extracted text for occurrences of words.
